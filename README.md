@@ -1,8 +1,11 @@
-- 👋 Hi, I’m @pyadav10
-- 👀 I’m interested in Automating Testing using different API's
-- 🌱 I’m currently learning what's new in tech
-- 💞️ I’m looking to collaborate on Appium automation
-- 📫 Reach me @y.a.d.a.v.0.1.p.a.n.k.aj@gmail.com
+# Hi, I'm Pankaj 👋
+
+Senior SDET with 10+ years of QA automation experience across InsurTech, FinTech, and mobility. I build test frameworks with Selenium, Playwright, REST Assured, and Java, and I'm now focused on AI-driven testing, including agentic pipelines built with LangChain and LangGraph that help generate, run, and analyze tests.
+
+🔧 **Stack:** Java · Selenium · Playwright · REST Assured · Appium · LangChain · LangGraph
+🤖 **Currently:** Building agentic AI tools for test automation
+🌱 **Learning:** What's new in AI tooling and API test automation
+📫 **Open to:** Collaboration on Appium and API automation, and conversations about agentic AI engineering
 
 <!---
 pyadav10/pyadav10 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
